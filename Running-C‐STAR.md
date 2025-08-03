@@ -29,3 +29,7 @@ As C-STAR's full autonomous movement has not been finalized, it is recommended t
 ### Joystick Movement
 
 # Activating C-STAR
+
+### Run C-STAR with Manual Drive
+
+### Run C-STAR Autonomously (In-Progress)
