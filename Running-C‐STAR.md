@@ -26,7 +26,17 @@ As C-STAR's full autonomous movement has not been finalized, it is recommended t
 
 ### Keyboard Movement
 
+This method of movement uses the WASD and Enter Key on your PC. It requires you to run the Python program /control/motor_test_wasd.py on C-STAR.
+
+To control the bot, hit `W then Enter` to move straight, `S then Enter` to move backwards, `D then Enter` to rotate clockwise, and `A then Enter` to rotate counterclockwise. You can make C-STAR stop moving by killing the motor_test_wasd.py program with `Ctrl+C`. You can always rerun the program to resume movement.
+
 ### Joystick Movement
+
+This method of control has been tested with a PlayStation Sony DualSense Wireless Controller and utilizes a joystick. It requires you to establish a Bluetooth connection between the controller and C-STAR, then run /control/motor_test_controller.py on C-STAR.
+
+To establish a Bluetooth connection, you will need to ensure the PC has Bluetooth turned on and put the controller into pairing mode. Use `bluetoothctl` and `scan on` to scan for available devices and find the MAC address of the controller. Then, run `pair [MAC address]`, `connect [MAC address]`, `trust [MAC address]`, and `exit`.
+
+The joystick program work similarly to the keyboard program, in that forward and back on the joystick reflects on C-STAR, while right and left dictate which way C-STAR rotates. However, unlike with keyboard inputs, the bot will respond continually to joystick input, meaning it will stop automatically when the joystick is not being used.
 
 # Activating C-STAR
 
