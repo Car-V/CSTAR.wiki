@@ -1,5 +1,7 @@
 To begin, view _Connecting to C-STAR_ to ensure you can access C-STAR wirelessly. You would otherwise have to trail the bot as it maps the garage to maintain the wired connection. Typically, the PC is connected over Wi-Fi to C-STAR using Command Prompt.
 
+## Before Activating C-STAR
+
 Before activating C-STAR, a few steps need to be taken: Set up the Host Program and decide what method of movement is desired for C-STAR.
 
 ### Setting Up the Host Program
@@ -11,3 +13,5 @@ Before the Host Program can be used, it needs to be slightly modified.
 ### Deciding How C-STAR Will Move
 
 As C-STAR's full autonomous movement has not been finalized, it is recommended to use manual drive, either through keyboard or joystick input, the latter of which will require a Bluetooth connection. 
+
+## Activating C-STAR
