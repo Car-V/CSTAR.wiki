@@ -40,6 +40,34 @@ The joystick program works similarly to the keyboard program, in that forward an
 
 # Activating C-STAR
 
-### Run C-STAR with Manual Drive
+When ready to start C-STAR, mind the position and orientation of the bot's starting place. It is best to start in an area where obstacles are close by so the LiDAR will have an easier time understanding its surrounding and relative position.
 
-### Run C-STAR Autonomously (In-Progress)
+C-STAR requires many processes (ROS2 nodes) to run asynchronously in order to run properly. These nodes must be activated in the proper order. Normally, each node requires its own terminal to run in, meaning the user needs to open several terminals on their PC, all remotely connected to the RPi, to run the bot. Alternatively, there is a separate command that can be used to handle many nodes at once. The former process is better tested and can make debugging easier, however the latter remains an option for ease.
+
+To start, enter the `/ros2_ws/src` directory for each node. 
+
+### Running C-STAR with Manual Drive
+
+1. ros2 launch cstar_bot_description display.launch.py
+2. ros2 launch rplidar_ros rplidar_a1_launch.py
+3. ros2 launch rf2o_laser_odometry rf2o_laser_odometry.launch.py
+4. ros2 launch slam_toolbox online_async_launch.py
+5. ros2 run pose_listener pose_listener_exe (check these are the right names)
+6. Activate the Host Program on the PC
+7. ros2 run audio_sender audio_sender_exe
+(movement)
+
+### Running C-STAR Autonomously (In-Progress)
+
+1. ros2 launch cstar_bot_description display.launch.py
+2. ros2 launch rplidar_ros rplidar_a1_launch.py
+3. ros2 launch rf2o_laser_odometry rf2o_laser_odometry.launch.py
+4. ros2 launch slam_toolbox online_async_launch.py
+5. ros2 run pose_listener pose_listener_exe 
+6. ros2 run audio_sender audio_sender_exe
+6. ros2 launch nav2_bringup navigation_launch.py
+7. (Optional for debugging with RViz2) ros2 run nav2_costmap_2d_markers voxel_grid:=/local_costmap/voxel_grid visualization_marker:=/my_marker
+8. motor controller, waypoints, follow waypoints
+
+
+# Known Issues
