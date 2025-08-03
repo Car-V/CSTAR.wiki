@@ -62,6 +62,7 @@ To start, enter the `/ros2_ws/src` directory for each node.
 1. ros2 launch cstar_bot_description display.launch.py
 2. ros2 launch rplidar_ros rplidar_a1_launch.py
 3. ros2 launch rf2o_laser_odometry rf2o_laser_odometry.launch.py
+3.5 ros2 encoder thing (but make sure not just set to circle, or maybe dont use at all rn)
 4. ros2 launch slam_toolbox online_async_launch.py
 5. ros2 run pose_listener pose_listener_exe 
 6. ros2 run audio_sender audio_sender_exe
