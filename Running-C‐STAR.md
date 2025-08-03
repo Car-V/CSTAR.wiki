@@ -44,7 +44,7 @@ When ready to start C-STAR, mind the position and orientation of the bot's start
 
 C-STAR requires many processes (ROS2 nodes) to run asynchronously in order to run properly. These nodes must be activated in the proper order. Normally, each node requires its own terminal to run in, meaning the user needs to open several terminals on their PC, all remotely connected to the RPi, to run the bot. Alternatively, there is a separate command that can be used to handle many nodes at once. The former process is better tested and can make debugging easier, however the latter remains an option for ease.
 
-To start, enter the `/ros2_ws/src` directory for each node. 
+To start, enter the `/ros2_ws/src` directory for each node/terminal. 
 
 ### Running C-STAR with Manual Drive
 
