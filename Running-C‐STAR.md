@@ -36,7 +36,7 @@ This method of control has been tested with a PlayStation Sony DualSense Wireles
 
 To establish a Bluetooth connection, you will need to ensure the PC has Bluetooth turned on and put the controller into pairing mode. Use `bluetoothctl` and `scan on` to scan for available devices and find the MAC address of the controller. Then, run `pair [MAC address]`, `connect [MAC address]`, `trust [MAC address]`, and `exit`.
 
-The joystick program work similarly to the keyboard program, in that forward and back on the joystick reflects on C-STAR, while right and left dictate which way C-STAR rotates. However, unlike with keyboard inputs, the bot will respond continually to joystick input, meaning it will stop automatically when the joystick is not being used.
+The joystick program works similarly to the keyboard program, in that forward and backward on the joystick reflects on C-STAR, while right and left dictate which way C-STAR rotates. However, unlike with keyboard inputs, the bot will respond continually to joystick input, meaning it will stop automatically when the joystick is not being used.
 
 # Activating C-STAR
 
