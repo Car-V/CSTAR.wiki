@@ -5,3 +5,5 @@ Before activating C-STAR, a few steps need to be taken: Setting up the Host Prog
 ### Setting Up the Host Program
 
 ### Deciding How C-STAR Will Move
+
+As C-STAR's full autonomous movement has not been finalized, it is recommended to use manual drive, either through keyboard or joystick input, the latter of which will require a Bluetooth connection. 
