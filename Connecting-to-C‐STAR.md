@@ -51,3 +51,5 @@ To test whether your PC can see the RPi, you can type the following into the com
 For example, `ping 192.168.1.111`.
 
 If you get responses, then you should be able to remotely access the RPi. Otherwise, the RPi is not powered on, the devices are not on the same network, or the incorrect IPv4 address is being used.
+
+You can stop pinging with `Ctrl+C` on Windows.
