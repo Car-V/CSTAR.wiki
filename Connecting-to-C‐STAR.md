@@ -1,6 +1,6 @@
 In order to connect to C-STAR, the robot must be turned on. Click the power button on C-STAR’s chassis to turn on the bot. The button’s LED will turn green, and the 24-V battery will power the hardware inside the chassis and activate the fans. If this doesn’t occur, the battery may need charging. Use the power cord to charge the battery. In general, as C-STAR is an autonomously moving bot, it will not be physically connected to anything while active, but charging the battery will require plugging the bot into a wall outlet or portable power source. To ensure the bot does not activate any processes that might lead to its damage while plugged into something, do not have any ROS2 nodes activated while charging the battery.
 
-When working with C-STAR, 2 computers are involved: The **Raspberry Pi** (RPi) inside the chassis, which acts as the brain of C-STAR itself, and a separate **Personal Computer** (PC). The RPi contains all the software that handles C-STAR’s local processes – essentially all the code in this repository – and the code can be accessed and modified through connecting to the RPi.
+When working with C-STAR, 2 computers are involved: The **Raspberry Pi** (RPi) inside the chassis, which acts as the brain of C-STAR itself, and a separate **Personal Computer** (PC, Windows preferred). The RPi contains all the software that handles C-STAR’s local processes – essentially all the code in this repository – and the code can be accessed and modified through connecting to the RPi.
 
 ### Before Heading Into the Field
 
