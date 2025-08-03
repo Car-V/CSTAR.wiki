@@ -36,7 +36,7 @@ You will then be prompted to enter the password. The Command Prompt interface wi
 
 If there is need to access the RPI's Desktop UI remotely, this is also possible but tends to be slow. Open the Remote Desktop Connection app on your PC. For Windows users, this is already installed and just needs to be searched for and opened. Mac users will need to install the [Microsoft Remote Desktop App](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/remote-desktop-mac).
 
-Because the RPi has been set up with XRDP server, you will be able to access C-STAR's Desktop UI remotely, allowing you to check Network Settings without being confined to the Linux Command Terminal. This will only work if the RPi is turned on, but logged out. Turning off the RPi does not guarantee it won't be logged on when you boot it up again, so you should always ensure you are logged out when finished with directly accessing the RPi. 
+Because the RPi has been set up with XRDP server, you will be able to access C-STAR's Desktop UI remotely, allowing you to check Network Settings without being confined to the Linux Command Terminal. Connecting this way will only work if the RPi is turned on but logged out. Turning off the RPi does not guarantee it won't be logged on when you boot it up again, so you should always ensure you are logged out when finished with directly accessing the RPi. 
 
 Enter the IPv4 address you want to use (Ethernet or Wi-Fi) under "Computer" and hit Connect. Then click Yes. Enter the username and password (username is `cstar-capstone`). You will be taken to a new window and be prompted to authenticate up to three times.
 
