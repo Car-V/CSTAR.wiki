@@ -20,7 +20,7 @@ To connect to the RPi using Ethernet, ensure an Ethernet cable is connected betw
 
 `ssh cstar-capstone@[CSTAR's Ethernet IPv4 address]`
 
-For example, `ssh cstar-capstone@192.168.1.111`. You will then be prompted to enter the password. You will not see the characters as you type for security reasons.
+For example, `ssh cstar-capstone@192.168.1.111`. You will then be prompted to enter the password to C-STAR. You will not see the characters as you type for security reasons.
 
 Once connected, the Command Prompt interface will be turned into the Linux Command Terminal on the RPi. You will be able to activate, access, and modify C-STAR internally just as if you were using the Command Terminal on the RPi. Here, you can use `ifconfig` to determine the RPi IPv4 address connected to the Wi-Fi network. You can also leave remote access by entering `exit`. You can open several terminals simultaneously as well by connecting remotely for each prompt window you open.
 
