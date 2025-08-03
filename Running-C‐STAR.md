@@ -1,1 +1,1 @@
-TBD
+View Connecting to C-STAR to ensure you can access C-STAR wirelessly. Otherwise, you would have to trail the bot as it maps the garage.
