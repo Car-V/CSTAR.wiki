@@ -14,6 +14,14 @@ As the IPv4 address attached to a network can occasionally change without prompt
 
 ### Connecting Remotely Through Ethernet and Command Prompt
 
+To connect to the RPi using Ethernet, ensure an Ethernet cable is connected between the RPi and the PC. On the PC, open the Command Prompt and type the following command:
+
+`ssh cstar-capstone@[CSTAR's Ethernet IPv4 address]`
+
+For example, `ssh cstar-capstone@192.168.1.111`. You will then be prompted to enter the password.
+
+Once connected, the Command Prompt interface will be turned into the Linux Command Terminal on the RPi. You will be able to activate, access, and modify C-STAR internally just as if you were using the Command Prompt on the RPi.
+
 ### Connecting Remotely Through Wi-Fi and Command Prompt
 
 ### Connection Remotely Through Remote Desktop Connection
