@@ -12,7 +12,7 @@ Note that the C-STAR team has adjusted settings for the RPi that allow it to be 
 
 As the IPv4 address attached to a network can occasionally change without prompting, sometimes it is inconvenient to confirm C-STAR’s IPv4 address while in the field. Therefore, there is a backup plan for confirming the IPv4 address that does not require a separate monitor, keyboard, and mouse, however its setup requires direct connection to the RPi. Connect an Ethernet cable between the RPi (the board has an Ethernet port) and the PC that will be used in the field. The Ethernet cable should also be the one you would use in the field. Confirm the IPv4 address that the RPi uses for the Ethernet connection and document it. This way, even if you do not have a monitor, keyboard, and mouse with you, you should always be able to remotely access the RPi through Ethernet connection between the RPi and PC, which can help with connecting to the proper wireless network for running C-STAR.
 
-To see all IPv4 addresses available to the RPi (such as if it can access a Wi-Fi network and is plugged into Ethernet), you can use the command `ifconfig` in the RPi Command Terminal.
+To see all IPv4 addresses available to the RPi (such as if it can access a Wi-Fi network and is plugged into Ethernet), you can use the command `ifconfig` in the RPi Command Terminal. If you can access the RPi's Desktop UI, you can also look at the Network Settings.
 
 ### Connecting Remotely Through Ethernet and Command Prompt
 
