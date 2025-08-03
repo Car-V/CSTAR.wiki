@@ -10,6 +10,16 @@ C-STAR's RPi handles all the local processes of the bot. This includes movement,
 
 Before the Host Program can be used, it needs to be slightly modified. 
 
+In line 181 is the following: `value = audio_manager("C:/Users/cathe/Desktop/received.wav") # UPDATE TO PROPER PATH`
+
+Replace `C:/Users/cathe/Desktop/received.wav` to the directory where the Host Program is located on the PC, then `/received.wav`. Or, `[Filepath for host_program.py]/received.wav`. 
+
+In line 188 is the following: `server = await websockets.serve(save_audio, "0.0.0.0", 8764)  # Replace with your server address and port`
+
+Replace `0.0.0.0` with the RPi IPv4 address you are attempting to connect to. Keep the quotation marks.
+
+Make sure you are able to run the Host Program on your PC. When in the Command Prompt, inside the directory where the program is located, the command is `python host_program.py`.
+
 ### Deciding How C-STAR Will Move
 
 As C-STAR's full autonomous movement has not been finalized, it is recommended to use manual drive, either through keyboard or joystick input, the latter of which will require a Bluetooth connection. 
