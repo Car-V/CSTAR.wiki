@@ -30,6 +30,8 @@ Ensure that the RPi and PC are connected to the same Wi-Fi network. Just as with
 
 `ssh cstar-capstone@[CSTAR's Wi-Fi IPv4 address]`
 
-You will then be prompted to enter the password. The Command Prompt interface will be turned into the Linux Command Terminal on the RPi.
+You will then be prompted to enter the password. The Command Prompt interface will be turned into the Linux Command Terminal on the RPi. As this is completely wireless, this is the most common setup for activating C-STAR's processes.
 
 ### Connection Remotely Through Remote Desktop Connection
+
+If there is need to access the RPI's Desktop UI remotely, this is also possible but tends to be slow. Open the Remote Desktop Connection app on your PC (it should be automatically installed on your Windows PC). Fill out the fields by inputting the IPv4 address you want to use (either Ethernet or Wi-Fi) and enter the username and password (username is `cstar-capstone`). Because the RPi has been set up with XRDP server, you will be able to access C-STAR's Desktop UI remotely, allowing you to check Network Settings without being confined to the Linux Command Terminal. You may need to enter the password up to 3 times. 
